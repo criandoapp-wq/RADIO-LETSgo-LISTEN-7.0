@@ -1,0 +1,6 @@
+{
+  "name": "Let's Go Listen",
+  "description": "A rádio que não para! Música ao vivo, chat em tempo real e integração social.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
